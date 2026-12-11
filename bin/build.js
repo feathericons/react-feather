@@ -16,8 +16,7 @@ if (!fs.existsSync(dir)) {
   fs.mkdirSync(dir);
 }
 
-const initialTypeDefinitions = `/// <reference types="react" />
-import { FC, SVGAttributes } from 'react';
+const initialTypeDefinitions = `import { FC, SVGAttributes } from 'react';
 
 export interface IconProps extends SVGAttributes<SVGElement> {
   color?: string;
